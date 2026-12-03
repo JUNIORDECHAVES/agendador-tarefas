@@ -43,7 +43,7 @@ public class JwtRequestFilter extends OncePerRequestFilter {
 
             if (username != null && SecurityContextHolder.getContext().getAuthentication() == null) {
 
-                UserDetails userDetails = userDetailsService.carregaDadosUsuario(username, token);
+                UserDetails userDetails = userDetailsService.carregaDadosUsuario(username, authorizationHeader);
 
                 if (jwtUtil.validateToken(token, username)) {
 

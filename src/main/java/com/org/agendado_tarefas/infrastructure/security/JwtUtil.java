@@ -13,7 +13,7 @@ import java.util.Date;
 public class JwtUtil {
 
 
-    private final String secretKey = "645uRxeTJEfpDD/MIBgUo4GHc77zN/rw1c50+SB+I5Q=";
+    private final String secretKey = "sua-chave-secreta-super-segura-que-deve-ser-bem-longa";
 
 
     public Claims extractClaims(String token) {
