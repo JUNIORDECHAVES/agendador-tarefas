@@ -38,6 +38,7 @@ public class TarefaController {
 
     @DeleteMapping
     public ResponseEntity<Void> deletaTarefaPorId(@RequestParam("id") String id) {
+        tarefaService.deletaTarefaPorId(id);
         return ResponseEntity.ok().build();
     }
 
